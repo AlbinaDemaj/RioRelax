@@ -157,6 +157,7 @@ export function Badge({ children, tone = "neutral" }) {
     green: "bg-palm/15 text-palm",
     gold: "bg-gold/20 text-[#8a6414]",
     dark: "bg-deep text-shell",
+    coral: "bg-coral/10 text-coral",
   };
   return <span className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${tones[tone]}`}>{children}</span>;
 }
