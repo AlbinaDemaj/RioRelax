@@ -1,3 +1,4 @@
+import BrandMark from "./BrandMark";
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
@@ -15,10 +16,7 @@ const links = [
 export function Logo({ light }) {
   return (
     <Link to="/" className="group flex items-center gap-2.5" aria-label="RioRelax — home">
-      <svg viewBox="0 0 40 24" className="h-6 w-10" aria-hidden="true">
-        <path d="M2 16c5-5 8-5 12 0s8 5 12 0 8-5 12 0" fill="none" stroke="#C9A45C" strokeWidth="3" strokeLinecap="round" />
-        <path d="M2 8c5-5 8-5 12 0s8 5 12 0 8-5 12 0" fill="none" stroke={light ? "#FAF7F1" : "#1D6A73"} strokeWidth="3" strokeLinecap="round" />
-      </svg>
+      <BrandMark light={light} className="h-10 w-10" />
       <span className={`font-display text-2xl font-semibold tracking-tight ${light ? "text-shell" : "text-deep"}`}>
         Rio<span className="italic">Relax</span>
       </span>
